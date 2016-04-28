@@ -10,3 +10,7 @@ Here we collect random useful information
 STOKEs sandbox catches SIGFPEs, and thus running STOKEs search in the sandbox causes gdb to pause very often.  To not have it stop for SIGFPEs (they are almost never a problem for STOKE), run this inside gdb:
 
     handle SIGFPE nostop noprint
+
+You can enable this by default by running the following command:
+
+    echo "handle SIGFPE nostop noprint" > .gdbinit
